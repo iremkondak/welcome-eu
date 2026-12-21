@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WelcomeEU | Çok Dilli Yeni Gelenler Rehberi</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="images/icon-192.png">
+
+    <meta name="theme-color" content="#183153">
+    
+    <link rel="apple-touch-icon" href="images/icon-192.png">
+</head>
+<body>
+    <header>
+        <h1>🌍 WelcomeEU</h1>
+        <nav>
+            <a href="index.html" id="home">Ana Sayfa</a>
+            <a href="services.html" id="services">Hizmetler</a>
+            <a href="favorites.html" id="favorites">Favorilerim</a>
+            <a href="offline.html" id="offline">Çevrimdışı Rehber</a>
+        </nav>
+        <select id="language">
+            <option value="tr">Türkçe</option>
+            <option value="en">English</option>
+            <option value="el">Ελληνικά</option>
+        </select>
+        
+
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2 id="welcome">Yeni şehrine hoş geldin! 🌍</h2>
+        
+            <p id="description">
+                İhtiyacın olan yerel hizmetleri kendi dilinde kolayca keşfet.
+            </p>
+        
+            <a href="services.html" class="hero-button" id="explore">
+                Hizmetleri Keşfet
+            </a>
+        </section>
+        <section class="cities">
+            <h2 id="chooseCity">Şehrini Seç</h2>
+        
+            <div class="city-container">
+        
+                <a href="services.html?city=istanbul" class="city-card">
+                    <h3 id="istanbul">🇹🇷 İstanbul</h3>
+                    <p id="turkey">Türkiye</p>
+                </a>
+        
+                <a href="services.html?city=athens" class="city-card">
+                    <h3 id="athens">🇬🇷 Atina</h3>
+                    <p id="greece">Yunanistan</p>
+                </a>
+        
+            </div>
+        </section>
+        <section class="categories">
+            <h2 id="categories">Hizmet Kategorileri</h2>
+        
+            <div class="category-container">
+        
+                <a href="services.html?category=health" class="category-card">
+                    <h3 id="health">🏥 Sağlık</h3>
+                    <p id="healthDesc">Hastaneler ve eczaneler</p>
+                </a>
+        
+                <a href="services.html?category=transport" class="category-card">
+                    <h3 id="transport">🚌 Ulaşım</h3>
+                    <p id="transportDesc">Metro, otobüs ve toplu taşıma</p>
+                </a>
+        
+                <a href="services.html?category=education" class="category-card">
+                    <h3 id="education">🎓 Eğitim</h3>
+                    <p id="educationDesc">Okullar ve dil kursları</p>
+                </a>
+        
+                <a href="services.html?category=official" class="category-card">
+                    <h3 id="official">🏛️ Resmî İşlemler</h3>
+                    <p id="officialDesc">Belediye ve göçmenlik işlemleri</p>
+                </a>
+        
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>🌍 WelcomeEU</p>
+        <p id="slogan">Herkes için erişilebilir bir şehir.</p>
+        <p id="copyright">© 2026 WelcomeEU | Tüm hakları saklıdır.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

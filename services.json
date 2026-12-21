@@ -1,0 +1,172 @@
+[
+    {
+        "id": 1,
+        "city": "istanbul",
+        "category": "health",
+        "icon": "🏥",
+        "name": {
+            "tr": "Devlet Hastanesi",
+            "en": "Public Hospital",
+            "el": "Δημόσιο νοσοκομείο"
+        },
+        "description": {
+            "tr": "Sağlık ve tedavi hizmetleri.",
+            "en": "Healthcare and medical treatment services.",
+            "el": "Υπηρεσίες υγείας και θεραπείας."
+        },
+        "verified": true
+    },
+    {
+        "id": 2,
+        "city": "istanbul",
+        "category": "health",
+        "icon": "💊",
+        "name": {
+            "tr": "Eczane",
+            "en": "Pharmacy",
+            "el": "Φαρμακείο"
+        },
+        "description": {
+            "tr": "İlaç ve sağlık ürünleri.",
+            "en": "Medicines and healthcare products.",
+            "el": "Φάρμακα και προϊόντα υγείας."
+        },
+        "verified": true
+    },
+    {
+        "id": 3,
+        "city": "istanbul",
+        "category": "transport",
+        "icon": "🚇",
+        "name": {
+            "tr": "Metro Hizmetleri",
+            "en": "Metro Services",
+            "el": "Υπηρεσίες μετρό"
+        },
+        "description": {
+            "tr": "Şehir içi metro ulaşımı.",
+            "en": "Urban metro transportation.",
+            "el": "Αστικές μετακινήσεις με μετρό."
+        },
+        "verified": true
+    },
+    {
+        "id": 4,
+        "city": "istanbul",
+        "category": "education",
+        "icon": "📚",
+        "name": {
+            "tr": "Türkçe Dil Kursu",
+            "en": "Turkish Language Course",
+            "el": "Μαθήματα τουρκικής γλώσσας"
+        },
+        "description": {
+            "tr": "Yeni gelenler için Türkçe eğitimi.",
+            "en": "Turkish language education for newcomers.",
+            "el": "Εκμάθηση τουρκικών για νεοαφιχθέντες."
+        },
+        "verified": true
+    },
+    {
+        "id": 5,
+        "city": "istanbul",
+        "category": "official",
+        "icon": "🏛️",
+        "name": {
+            "tr": "Göç İdaresi",
+            "en": "Migration Office",
+            "el": "Υπηρεσία μετανάστευσης"
+        },
+        "description": {
+            "tr": "İkamet ve göçmenlik işlemleri.",
+            "en": "Residence and immigration procedures.",
+            "el": "Διαδικασίες διαμονής και μετανάστευσης."
+        },
+        "verified": true
+    },
+    {
+        "id": 6,
+        "city": "athens",
+        "category": "health",
+        "icon": "🏥",
+        "name": {
+            "tr": "Atina Hastanesi",
+            "en": "Athens Hospital",
+            "el": "Νοσοκομείο στην Αθήνα"
+        },
+        "description": {
+            "tr": "Sağlık ve tedavi hizmetleri.",
+            "en": "Healthcare and medical treatment services.",
+            "el": "Υπηρεσίες υγείας και θεραπείας."
+        },
+        "verified": true
+    },
+    {
+        "id": 7,
+        "city": "athens",
+        "category": "transport",
+        "icon": "🚇",
+        "name": {
+            "tr": "Atina Metrosu",
+            "en": "Athens Metro",
+            "el": "Μετρό Αθήνας"
+        },
+        "description": {
+            "tr": "Şehir içi metro ulaşımı.",
+            "en": "Urban metro transportation.",
+            "el": "Αστικές μετακινήσεις με μετρό."
+        },
+        "verified": true
+    },
+    {
+        "id": 8,
+        "city": "athens",
+        "category": "transport",
+        "icon": "🚌",
+        "name": {
+            "tr": "Otobüs Hizmetleri",
+            "en": "Bus Services",
+            "el": "Υπηρεσίες λεωφορείων"
+        },
+        "description": {
+            "tr": "Toplu taşıma hizmetleri.",
+            "en": "Public transportation services.",
+            "el": "Υπηρεσίες δημόσιων συγκοινωνιών."
+        },
+        "verified": true
+    },
+    {
+        "id": 9,
+        "city": "athens",
+        "category": "education",
+        "icon": "🎓",
+        "name": {
+            "tr": "Yunanca Dil Kursu",
+            "en": "Greek Language Course",
+            "el": "Μαθήματα ελληνικής γλώσσας"
+        },
+        "description": {
+            "tr": "Yeni gelenler için Yunanca eğitimi.",
+            "en": "Greek language education for newcomers.",
+            "el": "Εκμάθηση ελληνικών για νεοαφιχθέντες."
+        },
+        "verified": false
+    },
+    {
+        "id": 10,
+        "city": "athens",
+        "category": "official",
+        "icon": "🏛️",
+        "name": {
+            "tr": "Belediye Danışma Merkezi",
+            "en": "Municipal Information Center",
+            "el": "Δημοτικό κέντρο πληροφοριών"
+        },
+        "description": {
+            "tr": "Yerel hizmetler hakkında danışmanlık.",
+            "en": "Information about local services.",
+            "el": "Πληροφορίες για τις τοπικές υπηρεσίες."
+        },
+        "verified": false
+    }
+]

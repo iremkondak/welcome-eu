@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WelcomeEU | Çevrimdışı Rehber</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="images/icon-192.png">
+
+<meta name="theme-color" content="#183153">
+
+<link rel="apple-touch-icon" href="images/icon-192.png">
+</head>
+<body>
+
+    <header>
+        <h1>🌍 WelcomeEU</h1>
+
+        <nav>
+            <a href="index.html" id="home">Ana Sayfa</a>
+            <a href="services.html" id="services">Hizmetler</a>
+            <a href="favorites.html" id="favorites">Favorilerim</a>
+            <a href="offline.html" id="offline">Çevrimdışı Rehber</a>
+        </nav>
+
+        <select id="language">
+            <option value="tr">Türkçe</option>
+            <option value="en">English</option>
+            <option value="el">Ελληνικά</option>
+        </select>
+    </header>
+
+    <main>
+
+        <section class="services-intro">
+            <h2 id="offlineTitle">📥 Çevrimdışı Rehber</h2>
+
+            <p id="offlineDesc">
+                Hizmet bilgilerini kaydet ve internet olmadan eriş.
+            </p>
+
+            <p id="connectionStatus"></p>
+
+            <button id="downloadGuide" class="download-button">
+                📥 Rehberi Kaydet
+            </button>
+
+            <p id="downloadStatus"></p>
+        </section>
+
+        <section id="offlineContainer"></section>
+
+    </main>
+
+    <footer>
+        <p>🌍 WelcomeEU</p>
+        <p id="slogan">Herkes için erişilebilir bir şehir.</p>
+        <p id="copyright">© 2026 WelcomeEU</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="offline.js"></script>
+
+</body>
+</html>

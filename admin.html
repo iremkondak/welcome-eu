@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WelcomeEU | Yönetici Paneli</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="images/icon-192.png">
+<meta name="theme-color" content="#183153">
+
+<link rel="apple-touch-icon" href="images/icon-192.png">
+</head>
+<body>
+
+    <header>
+        <h1>🌍 WelcomeEU Admin</h1>
+
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="services.html">Hizmetler</a>
+            <a href="admin.html">Yönetici Paneli</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="services-intro">
+            <h2>🛡️ Yönetici Paneli</h2>
+            <p>Hizmet kayıtlarını incele ve doğrula.</p>
+        </section>
+
+        <section class="admin-stats">
+
+            <div class="stat-card">
+                <h3>Toplam Hizmet</h3>
+                <span id="totalServices">0</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Onaylanan</h3>
+                <span id="verifiedServices">0</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Onay Bekleyen</h3>
+                <span id="pendingServices">0</span>
+            </div>
+
+        </section>
+
+        <section class="admin-section">
+
+            <h2>📋 Hizmet Doğrulama Kuyruğu</h2>
+
+            <div id="adminContainer"></div>
+
+        </section>
+        <section class="admin-section">
+
+            <h2>🌐 Çeviri Yönetimi</h2>
+        
+            <div class="translation-panel">
+        
+                <label for="translationService">
+                    Düzenlenecek Hizmet
+                </label>
+        
+                <select id="translationService"></select>
+        
+                <label for="translationLanguage">
+                    Çeviri Dili
+                </label>
+        
+                <select id="translationLanguage">
+                    <option value="tr">Türkçe</option>
+                    <option value="en">English</option>
+                    <option value="el">Ελληνικά</option>
+                </select>
+        
+                <label for="translationName">
+                    Hizmet Adı
+                </label>
+        
+                <input type="text" id="translationName">
+        
+                <label for="translationDescription">
+                    Hizmet Açıklaması
+                </label>
+        
+                <textarea id="translationDescription"
+                    rows="5"></textarea>
+        
+                <button class="approve-button"
+                    id="saveTranslation">
+                    💾 Çeviriyi Kaydet
+                </button>
+        
+                <p id="translationStatus"></p>
+        
+            </div>
+        
+        </section>
+    </main>
+
+    <footer>
+        <p>🌍 WelcomeEU</p>
+        <p>© 2026 WelcomeEU</p>
+    </footer>
+
+    <script src="admin.js"></script>
+    <script src="translation.js"></script>
+
+</body>
+</html>

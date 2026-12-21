@@ -1,0 +1,24 @@
+{
+    "id": "./",
+    "name": "WelcomeEU - Multilingual City Guide",
+    "short_name": "WelcomeEU",
+    "description": "Çok dilli yeni gelenler şehir rehberi",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#F8F9FC",
+    "theme_color": "#183153",
+    "lang": "tr",
+    "icons": [
+        {
+            "src": "./images/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "./images/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

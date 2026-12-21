@@ -1,0 +1,143 @@
+
+{
+    "1": {
+        "info": {
+            "tr": "MHRS üzerinden hastane ve doktor randevusu alabilirsiniz. Kimlik doğrulaması gerekebilir.",
+            "en": "Book hospital and doctor appointments through MHRS. Identity verification may be required.",
+            "el": "Κλείστε ραντεβού μέσω του MHRS. Ενδέχεται να απαιτείται ταυτοποίηση."
+        },
+        "button": {
+            "tr": "Hastane Randevusu Al",
+            "en": "Book an Appointment",
+            "el": "Κλείστε ραντεβού"
+        },
+        "website": "https://www.mhrs.gov.tr/",
+        "mapQuery": "Devlet Hastanesi İstanbul"
+    },
+    "2": {
+        "info": {
+            "tr": "İstanbul'daki eczaneleri, nöbetçi eczaneleri, adresleri ve telefon numaralarını görüntüleyebilirsiniz.",
+            "en": "Find pharmacies, on-duty pharmacies, addresses and phone numbers in Istanbul.",
+            "el": "Βρείτε φαρμακεία, εφημερεύοντα φαρμακεία, διευθύνσεις και τηλέφωνα στην Κωνσταντινούπολη."
+        },
+        "button": {
+            "tr": "Nöbetçi Eczaneleri Gör",
+            "en": "Find On-Duty Pharmacies",
+            "el": "Εφημερεύοντα φαρμακεία"
+        },
+        "website": "https://eczane.ibb.istanbul/",
+        "mapQuery": "Eczane İstanbul"
+    },
+    "3": {
+        "info": {
+            "tr": "İstanbul metro hatları, istasyonlar, ulaşım haritaları ve sefer bilgilerine ulaşabilirsiniz.",
+            "en": "Explore Istanbul metro lines, stations, transport maps and schedules.",
+            "el": "Δείτε τις γραμμές του μετρό, τους σταθμούς, τους χάρτες και τα δρομολόγια."
+        },
+        "button": {
+            "tr": "Metro Hatlarını İncele",
+            "en": "Explore Metro Lines",
+            "el": "Γραμμές μετρό"
+        },
+        "website": "https://www.metro.istanbul/",
+        "mapQuery": "Metro istasyonu İstanbul"
+    },
+    "4": {
+        "info": {
+            "tr": "Enstitü İstanbul İSMEK üzerinden yabancılar için Türkçe eğitimlerini inceleyebilirsiniz.",
+            "en": "Explore Turkish language courses for foreigners through Istanbul ISMEK.",
+            "el": "Αναζητήστε μαθήματα τουρκικής γλώσσας για αλλοδαπούς μέσω του ISMEK."
+        },
+        "button": {
+            "tr": "Türkçe Kurslarını İncele",
+            "en": "Explore Turkish Courses",
+            "el": "Μαθήματα τουρκικών"
+        },
+        "website": "https://enstitu.ibb.istanbul/portal/egitim_detay.aspx?BransCode=5603",
+        "mapQuery": "İSMEK Dil Okulu İstanbul"
+    },
+    "5": {
+        "info": {
+            "tr": "İkamet izni başvurusu ve gerekli belgeler hakkında e-İkamet sisteminden bilgi alabilirsiniz.",
+            "en": "Find residence permit applications and required documents through the e-Residence system.",
+            "el": "Βρείτε πληροφορίες για αιτήσεις άδειας διαμονής και απαραίτητα δικαιολογητικά."
+        },
+        "button": {
+            "tr": "İkamet İşlemlerine Git",
+            "en": "Residence Permit Services",
+            "el": "Υπηρεσίες άδειας διαμονής"
+        },
+        "website": "https://e-ikamet.goc.gov.tr/",
+        "mapQuery": "İstanbul İl Göç İdaresi Müdürlüğü"
+    },
+    "6": {
+        "info": {
+            "tr": "Atina'daki sağlık hizmetleri ve göçmenlere yönelik sağlık desteği hakkında bilgi alın.",
+            "en": "Find information about healthcare and medical assistance for migrants in Athens.",
+            "el": "Βρείτε πληροφορίες για υπηρεσίες υγείας και ιατρική υποστήριξη μεταναστών στην Αθήνα."
+        },
+        "button": {
+            "tr": "Sağlık Hizmetlerini İncele",
+            "en": "Explore Healthcare Services",
+            "el": "Υπηρεσίες υγείας"
+        },
+        "website": "https://help.unhcr.org/greece/seek-help/athens/",
+        "mapQuery": "Νοσοκομεία Αθήνα"
+    },
+    "7": {
+        "info": {
+            "tr": "Atina metro hatlarını, istasyonları, ulaşım kartlarını ve sefer saatlerini inceleyebilirsiniz.",
+            "en": "Explore Athens metro lines, stations, travel cards and timetables.",
+            "el": "Δείτε τις γραμμές του μετρό, τους σταθμούς, τις κάρτες και τα δρομολόγια."
+        },
+        "button": {
+            "tr": "Atina Metro Haritası ve Hatları",
+            "en": "Athens Metro Map and Lines",
+            "el": "Χάρτης και γραμμές μετρό"
+        },
+        "website": "https://www.stasy.gr/en/",
+        "mapQuery": "Metro stations Athens Greece"
+    },
+    "8": {
+        "info": {
+            "tr": "OASA sistemi üzerinden otobüs hatlarını, durakları ve tahmini varış saatlerini öğrenebilirsiniz.",
+            "en": "Find bus routes, stops and estimated arrival times through OASA.",
+            "el": "Βρείτε γραμμές λεωφορείων, στάσεις και εκτιμώμενους χρόνους άφιξης μέσω του ΟΑΣΑ."
+        },
+        "button": {
+            "tr": "Otobüs Seferlerini Gör",
+            "en": "View Bus Schedules",
+            "el": "Δρομολόγια λεωφορείων"
+        },
+        "website": "https://telematics.oasa.gr/en/",
+        "mapQuery": "Bus stops Athens Greece"
+    },
+    "9": {
+        "info": {
+            "tr": "Göçmenlere yönelik Yunanca dil eğitimleri ve eğitim merkezleri hakkında bilgi alabilirsiniz.",
+            "en": "Find Greek language courses and learning centres for migrants.",
+            "el": "Βρείτε μαθήματα ελληνικής γλώσσας και εκπαιδευτικά κέντρα για μετανάστες."
+        },
+        "button": {
+            "tr": "Yunanca Kurslarını İncele",
+            "en": "Explore Greek Courses",
+            "el": "Μαθήματα ελληνικών"
+        },
+        "website": "https://migration.gov.gr/en/migration-policy/integration/draseis-koinonikis-entaxis-se-ethniko-epipedo/mathimata-ellinikis-glossas/",
+        "mapQuery": "Greek language schools Athens"
+    },
+    "10": {
+        "info": {
+            "tr": "Atina Belediyesi'nin vatandaş hizmetleri, danışma merkezleri ve iletişim bilgilerine ulaşabilirsiniz.",
+            "en": "Access municipal services, citizen support centres and contact information.",
+            "el": "Βρείτε δημοτικές υπηρεσίες, κέντρα εξυπηρέτησης πολιτών και στοιχεία επικοινωνίας."
+        },
+        "button": {
+            "tr": "Belediye Hizmetlerini Gör",
+            "en": "View Municipal Services",
+            "el": "Δημοτικές υπηρεσίες"
+        },
+        "website": "https://www.cityofathens.gr/en/",
+        "mapQuery": "Athens Municipality Citizen Service Center"
+    }
+}
